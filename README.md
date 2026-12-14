@@ -43,6 +43,7 @@ Investigación de tráfico de red, análisis de PCAPs y detección de exfiltraci
 | **WireDive** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Medium/WireDive/WireDive_CyberDefenders.pdf) | [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/wiredive/) | 🟡 Medium | `Wireshark` |
 | **HoneyBOT** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Medium/HoneyBOT/HoneyBOT_CyberDefenders.pdf) | [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/honeybot/) | 🟡 Medium | `Wireshark` `Whois` `VirusTotal` `scdbg` |
 | **Noxious** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/HackTheBox/Very%20Easy/Noxious/Noxious_CyberDefenders.pdf) | [HackTheBox](https://app.hackthebox.com/sherlocks/Noxious) | 🔵 Very Easy | `Wireshark` `Hashcat` |
+| **CallMeOnTheChain - EtherRAT Lab** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Medium/CallMeOnTheChain%20-%20EtherRAT%20Lab/CallMeOnTheChain%20-%20EtherRAT%20Lab_CyberDefenders.pdf) | [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/callmeonthechain-etherrat/) | 🟡 Medium | `Wireshark` `CyberChef` `Etherscan` `Dedaub` |
 
 ### Cyber Threat Intelligence
 Extracción de Indicadores de Compromiso (IoCs) y análisis de comportamiento de artefactos maliciosos.
@@ -170,6 +171,7 @@ Algunas de las herramientas utilizadas en estas resoluciones incluyen:
 | | XLMMacroDeobfuscator | https://github.com/DissectMalware/XLMMacroDeobfuscator |
 | | rtfdump | https://github.com/DidierStevens/DidierStevensSuite/blob/master/rtfdump.py |
 | | Hexed.it | https://hexed.it/ |
+| | Dedaub | https://app.dedaub.com/ |
 | **Procesamiento y Análisis de Datos** | CyberChef | https://gchq.github.io/CyberChef/ |
 | | QuickHash | https://www.quickhash-gui.org/ |
 | | Hashcat | https://hashcat.net/hashcat/ |
@@ -198,5 +200,6 @@ Algunas de las herramientas utilizadas en estas resoluciones incluyen:
 | | urlscan.io | https://urlscan.io/ |
 | | microlink.io | https://github.com/microlinkhq |
 | | Kaspersky Threat Intelligence Portal | https://opentip.kaspersky.com/ |
+| | Etherscan | https://etherscan.io/ |
 ---
 *Este repositorio se actualiza continuamente con nuevos escenarios, reportes y análisis técnicos.*
