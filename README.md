@@ -2,7 +2,6 @@
 
 ![Status](https://img.shields.io/badge/Status-Active_Project-success)
 ![Focus](https://img.shields.io/badge/Focus-Blue_Team_%7C_DFIR_%7C_Threat_Intel-blue)
-![Goal](https://img.shields.io/badge/Goal-30+_Labs-orange)
 
 Bienvenido a mi repositorio técnico de investigaciones forenses y respuesta a incidentes. 
 
