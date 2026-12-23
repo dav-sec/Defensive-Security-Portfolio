@@ -45,7 +45,7 @@ Investigación de tráfico de red, análisis de PCAPs y detección de exfiltraci
 | **Noxious** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/HackTheBox/Very%20Easy/Noxious/Noxious_CyberDefenders.pdf) | [HackTheBox](https://app.hackthebox.com/sherlocks/Noxious) | 🔵 Very Easy | `Wireshark` `Hashcat` |
 | **CallMeOnTheChain - EtherRAT** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Medium/CallMeOnTheChain%20-%20EtherRAT%20Lab/CallMeOnTheChain%20-%20EtherRAT%20Lab_CyberDefenders.pdf) | [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/callmeonthechain-etherrat/) | 🟡 Medium | `Wireshark` `CyberChef` `Etherscan` `Dedaub` |
 | **ProxyShell** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Hard/ProxyShell%20Lab/ProxyShell%20Lab_CyberDefenders.pdf) | [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/proxyshell/) | 🔴 Hard | `Wireshark` `Zui` `CyberChef` `John the Ripper` |
-
+| **SolarDisruption** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Hard/SolarDisruption/SolarDisruption_CyberDefenders.pdf) | [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/solardisruption/) | 🔴 Hard | `Wireshark` |
 
 ### Cyber Threat Intelligence
 Extracción de Indicadores de Compromiso (IoCs) y análisis de comportamiento de artefactos maliciosos.
