@@ -115,6 +115,7 @@ Análisis proactivo y reactivo de eventos de seguridad. Correlación avanzada de
 | :--- | :---: | :---: | :---: | :--- |
 | **Investigating with Splunk** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/TryHackMe/Medium/Investigating%20with%20Splunk/Investigating%20with%20Splunk_TryHackMe.pdf) | [TryHackMe](https://tryhackme.com/room/investigatingwithsplunk) | 🟡 Medium | `Splunk` `Cyberchef` |
 | **GhostConnect - TA583** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Easy/GhostConnect%20-%20TA583/GhostConnect%20-%20TA583_CyberDefenders.pdf) | [Cyberdefenders](https://cyberdefenders.org/blueteam-ctf-challenges/ghostconnect-ta583/) | 🟢 Easy | `Splunk` `VirusTotal` |
+| **Qradar101** | [PDF](https://github.com/dav-sec/Defensive-Security-Portfolio/blob/main/Writeups/CyberDefenders/Medium/Qradar101/Qradar101_CyberDefenders.pdf) | [Cyberdefenders](https://cyberdefenders.org/blueteam-ctf-challenges/qradar101/) | 🟡 Medium | `QRadar` |
 
 ### End-to-End
 Casos multidisciplinarios que combinan distintas técnicas y herramientas para reconstruir una investigación de principio a fin.
@@ -150,6 +151,7 @@ Algunas de las herramientas utilizadas en estas resoluciones incluyen:
 | | VeraCrypt | https://veracrypt.io/ |
 | | GnuPG | https://gnupg.org/ |
 | **SIEM & Log Analysis** | Splunk | https://www.splunk.com/ |
+| | QRadar | https://www.ibm.com/products/qradar-siem |
 | **Ingeniería Inversa y Análisis de Malware** | Detect It Easy (DIE) | https://github.com/horsicq/Detect-It-Easy |
 | | PEStudio | https://www.winitor.com/ |
 | | x32dbg | https://x64dbg.com/ |
